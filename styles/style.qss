@@ -1,0 +1,79 @@
+/* Minimal QSS for the project - customize as needed */
+QWidget {
+  background-color: #f7f9fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 10pt;
+  color: #222222;
+}
+
+QMainWindow {
+  background-color: #f7f9fb;
+}
+
+/* Header bar */
+#appHeader {
+  background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #2b6f95, stop:1 #1f5a7a);
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Details card */
+#detailsCard {
+  background: white;
+  border: 1px solid #d6e6f2;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+QPushButton {
+  background-color: #2b6f95;
+  color: white;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+
+QPushButton:hover {
+  background-color: #1f5a7a;
+}
+
+QLineEdit, QTextEdit, QComboBox {
+  background-color: white;
+  border: 1px solid #cfd8e3;
+  padding: 6px;
+  color: #222222;
+}
+
+QTableView, QTableView QHeaderView::section, QHeaderView::section {
+  color: #222222;
+}
+
+QTableView {
+  background-color: white;
+  gridline-color: #e6eef5;
+}
+
+QTableView QHeaderView::section {
+  background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #eef7fb, stop:1 #dbeef9);
+  padding: 6px;
+  border: 1px solid #cfd8e3;
+}
+
+/* header author label */
+#headerAuthor {
+  color: #100f0fff;
+  padding-left: 8px;
+}
+
+/* header help button */
+#headerHelpButton {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+#headerHelpButton:hover {
+  background: rgba(255,255,255,0.08);
+}
